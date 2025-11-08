@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\SEMANA 12 EJERCICIOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39F76723-79C5-49EE-9918-E2F963295EF3}|..\\EJERCICIOS SEMANA 12\\EJERCICIOS SEMANA 12.csproj|c:\\users\\ramos\\onedrive\\escritorio\\semana 12 desarrollo y main\\ejercicios semana 12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83411BA3-33E9-42E4-9452-406D8DC0A50A}|SEMANA 12 EJERCICIOS.csproj|c:\\users\\ramos\\onedrive\\escritorio\\semana 12 desarrollo y main\\semana 12 ejercicios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83411BA3-33E9-42E4-9452-406D8DC0A50A}|SEMANA 12 EJERCICIOS.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39F76723-79C5-49EE-9918-E2F963295EF3}|..\\EJERCICIOS SEMANA 12\\EJERCICIOS SEMANA 12.csproj|c:\\users\\ramos\\onedrive\\escritorio\\semana 12 desarrollo y main\\ejercicios semana 12\\clase menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CLASE MENU.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\EJERCICIOS SEMANA 12\\CLASE MENU.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIOS SEMANA 12\\CLASE MENU.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\EJERCICIOS SEMANA 12\\CLASE MENU.cs",
+              "RelativeToolTip": "..\\EJERCICIOS SEMANA 12\\CLASE MENU.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:17:34.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\EJERCICIOS SEMANA 12\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIOS SEMANA 12\\Program.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\EJERCICIOS SEMANA 12\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIOS SEMANA 12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:17:00.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\SEMANA 12 EJERCICIOS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\SEMANA 12 DESARROLLO Y MAIN\\SEMANA 12 EJERCICIOS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:15:22.305Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
